@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let pilihan;
+
+      do{
+        pilihan = prompt("masukkan pilihan");
+
+        if(pilihan == "1 "){
+            let a = Number(prompt("masukkan angka pertama :"));
+            let b = Number(prompt("masukkan angka kedua :"));
+            const jumlah = (a, b) => a + b;
+            alert (jumlah(a,b));
+
+        } else if (pilihan == "2") {
+            let a = Number(prompt("masukkan angka pertama:"));
+            let b = Number(prompt("masukkan angka kedua:"));
+            const kurang = (a, b) => a - b;
+            alert (kurang(a,b));
+        }else if (pilihan == "3"){
+            let a = Number(prompt("masukkan angka pertama:"));
+            let b = Number(prompt("masukkan angka kedua:"));
+            const kali = (a,b) => a * b;
+            alert (kali(a,b));
+        }else if (pilihan == "4"){
+          let a = Number(prompt("masukkan angka pertama:"));
+          let b = Number(prompt("masukkan angka kedua:"));
+          const bagi = (a, b) => a / b;
+          alert (bagi(a,b));
+        }
+      } while (pilihan != "5");
+    </script>
+</body>
+</html>
